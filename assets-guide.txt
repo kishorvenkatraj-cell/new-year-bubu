@@ -1,0 +1,16 @@
+ASSETS GUIDE — where each file goes
+
+Put these files in the "assets" folder (same level as index.html):
+
+1. background-music.mp3   Your background music. Quiet instrumental works best. MP3 format.
+2. my-voice.mp3           Your personal voice recording. MP3 or M4A format.
+3. dedicated-song.mp3     Your Tamil song. MP3 format.
+
+Optional images, inside assets/images/:
+- favicon.png           Small square icon for the browser tab (32x32 or 64x64).
+- share-image.jpg       Picture that appears when the link is shared on WhatsApp (1200x630 recommended).
+
+Names must match exactly, including lowercase letters and the .mp3 ending.
+If you use different names, change them in the CONTENT block in index.html.
+
+Text content (transcript, lyrics, letter) is typed inside index.html, not in this folder.

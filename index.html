@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Bubu — A New Year Surprise</title>
+  <meta name="description" content="A little New Year surprise, made just for Bubu." />
+
+  <meta property="og:title" content="Bubu — A New Year Surprise" />
+  <meta property="og:description" content="Tonight, I have something special for you." />
+  <meta property="og:type" content="website" />
+  <!-- After deploying, replace with your full https address, e.g.
+       https://your-site.netlify.app/assets/images/share-image.jpg -->
+  <meta property="og:image" content="assets/images/share-image.jpg" />
+  <meta name="theme-color" content="#0a0f2c" />
+
+  <!-- Favicon placeholder: add a small icon at assets/images/favicon.png (optional) -->
+  <link rel="icon" href="assets/images/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,400;1,500&family=Manrope:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-screen="0">
+
+<!-- =====================================================================
+     BUBU WEBSITE CONTENT MANAGEMENT
+     -----------------------------------------------------------------
+     Everything personal lives in the block marked "CONTENT" below,
+     inside this file. You do NOT need to open style.css or script.js.
+
+     1. BACKGROUND MUSIC      -> put file in assets/ (name in config)
+     2. MY VOICE RECORDING    -> put file in assets/ (name in config)
+     3. MY VOICE TEXT         -> voiceTranscript in config
+     4. MY DEDICATED SONG     -> put file in assets/ (name in config)
+     5. MY TAMIL LYRICS       -> songLyrics in config
+     6. MY LETTER             -> letter.paragraphs in config
+     7. FINAL MESSAGE         -> search this file for "final-3"
+   ===================================================================== -->
+
+<!-- ================= CONTENT: EDIT ONLY THIS BLOCK ================= -->
+<script>
+window.BUBU_CONFIG = {
+  audio: {
+    // 1. BACKGROUND MUSIC — save your file as assets/background-music.mp3
+    //    (or change the name here to match your file exactly)
+    background: "assets/background-music.mp3",
+    // Keep it quiet: 0.0 is silent, 1.0 is full. Around 0.15–0.25 works well.
+    backgroundVolume: 0.2,
+
+    // 2. MY PERSONAL VOICE RECORDING — save your recording as assets/my-voice.mp3
+    voice: "assets/my-voice.mp3",
+
+    // 4. MY DEDICATED SONG — save your song as assets/dedicated-song.mp3
+    song: "assets/dedicated-song.mp3"
+  },
+
+  // 3. MY VOICE RECORDING TEXT
+  // One entry per sentence, in order.
+  // start = the second in my-voice.mp3 when that sentence begins.
+  // Replace the examples below with my exact words and timings.
+  voiceTranscript: [
+    { start: 0, text: "உன்னோட பேசுற ஒவ்வொரு நிமிஷமும், என் வாழ்க்கையில கிடைக்கிற அழகான சந்தோஷம்." },
+    { start: 5, text: "உலகமே எனக்கு எதிரா நின்னாலும், உன் அன்பு என்கூட இருந்தா போதும்." }
+  ],
+
+  // 5. MY TAMIL SONG LYRICS
+  // One entry per line, in order. Paste the Tamil text exactly as written.
+  // time = the second in dedicated-song.mp3 when that line starts being sung.
+  songLyrics: [
+  { time: 0, text: "நானே.....நானே" },
+  { time: 5, text: "நானே...நானே...." },
+  { time: 10, text: "காலம் கடந்து நீ வாழணுமே," },
+  { time: 15, text: "சோகம் மறந்து நீ சிரிக்கணுமே." },
+  { time: 20, text: "என் உலகம் நீதானடி." },
+  { time: 25, text: "என் சாமி நீதானடி." },
+  { time: 30, text: "கையில் தினமும் உன்னை தாங்கணுமே." },
+  { time: 35, text: "இருவிரலும் ஒரு விரலா சேரணுமே." },
+  { time: 40, text: "என் தாயும் நீதானடி." },
+  { time: 45, text: "என் நாடியும் நீதானடி." },
+  { time: 50, text: "உன் பாதத்துல நான் வாழணுமே." },
+  { time: 55, text: "உன் பேச்சுல நான் மயங்கணுமே." },
+  { time: 60, text: "தினம் சாக்குறனே," },
+  { time: 65, text: "தினம் பிறகுறனே," },
+  { time: 70, text: "தாயே........." },
+  { time: 75, text: "உன்ன நினைச்சு தினம் வாடுற நான்" },
+  { time: 80, text: "உன்ன நேரில் பார்க்க தவிக்குற நான்" },
+  { time: 85, text: "உன்னால் என் மனம் அழுதது பாதி," },
+  { time: 90, text: "உன்னால் என் மனம் சிரித்தது பாதி." },
+  { time: 95, text: "ஒரு வார்த்தை போதும் பெண்ணே," },
+  { time: 100, text: "என் உயிரை உனக்காக கொடுப்பேனே." },
+  { time: 105, text: "ஒரு வார்த்தை போதும் பெண்ணே," },
+  { time: 110, text: "இந்த உலகை உனக்காக கொடுப்பேனே." },
+  { time: 115, text: "உன் பாதத்துல நான் வாழணுமே." },
+  { time: 120, text: "உன் பேச்சுல நான் மயங்கணுமே" },
+  { time: 125, text: "தினம் சாகுறேனே," },
+  { time: 130, text: "தினம் பிறகுறேனே," },
+  { time: 135, text: "தாயே........." },
+  { time: 140, text: "நானே.....நானே" },
+  { time: 145, text: "நானே...நானே...." }
+],
+
+  // 6. MY PERSONAL LETTER
+  // Each item below is one paragraph. Add or remove paragraphs as you like.
+  letter: {
+    paragraphs: [
+      " Hi Bubu ❤️, 2026 நம்ம life start பண்ணிட்டோம். நாளையிலிருந்து புது வருஷம் ஆரம்பிக்கப் போகுது. இனிமேல் நம்ம ரெண்டு பேரும் ஒண்ணா, strong ah எல்லா சூழ்நிலைகளையும் face பண்ணுவோம். எப்போதும் சந்தோஷமா, ஹாப்பியா இருப்போம். உங்க அம்மா அப்பா, எங்க அம்மா அப்பா எல்லாரும் சேர்ந்து, அன்போடும் சந்தோஷத்தோடும் நம்ம வாழ்க்கையை ஜாலியா வாழலாம். எவ்வளவு கஷ்டங்கள் வந்தாலும் ஒருத்தருக்கு ஒருத்தர் துணையா இருந்து, நம்ம வாழ்க்கையை அழகா அமைச்சுக்கலாம். ❤️🫂",
+      " Happy New Year, Bubu! I love you so much! ❤️"
+    ]
+  }
+};
+</script>
+<!-- ================= END OF CONTENT BLOCK ========================== -->
+
+<!-- Ambient layers -->
+<div class="sky" id="sky" aria-hidden="true">
+  <div class="moon"></div>
+  <div class="stars" id="stars"></div>
+</div>
+<canvas id="fireworks" aria-hidden="true"></canvas>
+<div class="hearts" id="hearts" aria-hidden="true"></div>
+
+<div class="progress" aria-hidden="true"><div class="progress-bar" id="progress-bar"></div></div>
+
+<main>
+
+  <!-- SCREEN 1 — welcome and open button -->
+  <section class="screen is-active" id="s-welcome" aria-label="Welcome">
+    <div class="screen-inner">
+      <h1 class="hero-title">Hey Bubu...</h1>
+      <p class="hero-sub">Tonight, I have something special for you.</p>
+      <button class="btn-glow" id="open-btn" type="button">Open Your Surprise <span aria-hidden="true">❤️</span></button>
+    </div>
+  </section>
+
+  <!-- SCREEN 2 — live countdown -->
+  <section class="screen" id="s-countdown" aria-label="New Year countdown">
+    <div class="screen-inner">
+      <p class="countdown-label" id="cd-label"></p>
+      <div class="cd-grid">
+        <div class="cd-card"><span class="cd-num" id="cd-days">00</span><span class="cd-unit">Days</span></div>
+        <div class="cd-card"><span class="cd-num" id="cd-hours">00</span><span class="cd-unit">Hours</span></div>
+        <div class="cd-card"><span class="cd-num" id="cd-minutes">00</span><span class="cd-unit">Minutes</span></div>
+        <div class="cd-card"><span class="cd-num" id="cd-seconds">00</span><span class="cd-unit">Seconds</span></div>
+      </div>
+      <p class="cd-celebrate" id="cd-celebrate" hidden>HAPPY NEW YEAR, BUBU!</p>
+      <div class="row">
+        <button class="btn-ghost" id="love-btn" type="button">Send Some Love ❤️</button>
+        <button class="btn-glow" type="button" data-next>Continue</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 3 — my voice with synced transcript -->
+  <section class="screen" id="s-voice" aria-label="My voice message">
+    <div class="screen-inner">
+      <h2 class="section-title">A Little Something From My Heart...</h2>
+      <p class="section-sub">Listen to my voice...</p>
+
+      <div class="voice-player">
+        <button class="play-orb" id="voice-play" type="button" aria-label="Play my voice message">▶</button>
+        <div class="wave" id="wave-voice" aria-hidden="true"></div>
+        <div class="seek-row">
+          <input type="range" id="voice-seek" min="0" max="1000" value="0" aria-label="Seek my voice message" />
+          <span class="time" id="voice-time">0:00 / 0:00</span>
+        </div>
+        <p class="note-inline" id="voice-note" hidden></p>
+      </div>
+
+      <div class="transcript" id="voice-transcript" aria-live="polite"></div>
+
+      <button class="btn-glow" type="button" data-next>Continue</button>
+    </div>
+  </section>
+
+  <!-- SCREEN 4 — envelope and letter -->
+  <section class="screen" id="s-letter" aria-label="My letter">
+    <div class="screen-inner">
+      <p class="letter-intro">Some feelings are too beautiful to explain...</p>
+
+      <div class="envelope-wrap">
+        <button class="envelope" id="envelope" type="button" aria-label="Open the letter"><span class="seal">❤</span></button>
+      </div>
+
+      <div class="letter-card" id="letter-card" hidden>
+        <div class="letter-body" id="letter-body"></div>
+      </div>
+
+      <button class="btn-glow" id="letter-next" type="button" data-next hidden>Continue</button>
+    </div>
+  </section>
+
+  <!-- SCREEN 5 — dedicated Tamil song with synced lyrics -->
+  <section class="screen" id="s-song" aria-label="My dedicated song">
+    <div class="screen-inner song-inner">
+      <div class="wave song-visual" id="wave-song" aria-hidden="true"></div>
+
+      <div class="lyrics" id="lyrics" aria-live="polite"></div>
+
+      <div class="song-controls">
+        <div class="song-top">
+          <button class="play-orb small" id="song-play" type="button" aria-label="Play my song">▶</button>
+          <label class="vol">
+            <span>Volume</span>
+            <input type="range" id="song-vol" min="0" max="1" step="0.01" value="1" aria-label="Song volume" />
+          </label>
+        </div>
+        <input type="range" id="song-seek" min="0" max="1000" value="0" aria-label="Seek my song" />
+        <div class="time-row"><span id="song-cur">0:00</span><span id="song-dur">0:00</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 6 — happy new year celebration -->
+  <section class="screen" id="s-celebrate" aria-label="New Year celebration">
+    <div class="screen-inner">
+      <h2 class="big-gold">HAPPY NEW YEAR, BUBU!</h2>
+      <button class="btn-glow" type="button" data-next>Continue</button>
+    </div>
+  </section>
+
+  <!-- SCREEN 7 — final message -->
+  <section class="screen" id="s-final" aria-label="Final message">
+    <div class="screen-inner">
+      <p class="final-line" id="final-1">HAPPY NEW YEAR, BUBU ❤️</p>
+      <p class="final-line" id="final-2">Thank you for being someone special.</p>
+      <p class="final-love" id="final-3">I LOVE YOU, BUBU ❤️</p>
+      <button class="btn-ghost" id="replay-btn" type="button" hidden>Replay</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- Background music control bar -->
+<div class="music-bar" id="music-bar">
+  <button class="icon-btn" id="bg-play" type="button" aria-label="Play or pause background music">▶</button>
+  <button class="text-btn" id="bg-mute" type="button" aria-label="Mute or unmute background music">Mute</button>
+  <input type="range" id="bg-vol" min="0" max="1" step="0.01" value="0.2" aria-label="Background music volume" />
+</div>
+
+<div class="note" id="note" role="status" aria-live="polite"></div>
+
+<!-- Audio elements. Their sources come from the CONTENT block above. -->
+<audio id="bg-music" loop preload="auto"></audio>
+<audio id="voice-audio" preload="metadata"></audio>
+<audio id="song-audio" preload="metadata"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
